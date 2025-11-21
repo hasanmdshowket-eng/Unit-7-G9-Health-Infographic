@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 7: Community Health Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Crimson Text', 'Times New Roman', serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <main class="container mx-auto p-4 py-8 md:p-12">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#003F5C] mb-4">A Visual Guide to Community Health</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">An analysis of the complex, interconnected factors defining health in our communities, from core concepts to actionable solutions.</p>
+        </header>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-[#003F5C] mb-6 text-center">1. What is Community Health?</h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-4xl mx-auto text-center">Community health is a holistic field that looks at the health of individuals as a single, collective issue, heavily influenced by their environment. To improve it, a multifaceted approach is required, balancing systematic management with individual empowerment.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#58508D]">
+                    <h3 class="text-xl font-bold text-[#58508D] mb-3 flex items-center"><span class="text-2xl mr-3">⚙️</span>Manage Systematically</h3>
+                    <p class="text-gray-700">Designing effective health management systems that benefit every individual and household within the community.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#BC5090]">
+                    <h3 class="text-xl font-bold text-[#BC5090] mb-3 flex items-center"><span class="text-2xl mr-3">🌍</span>Manage Holistically</h3>
+                    <p class="text-gray-700">Addressing physical, mental, social, intellectual, and environmental health as an interconnected whole.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-[#FF6361]">
+                    <h3 class="text-xl font-bold text-[#FF6361] mb-3 flex items-center"><span class="text-2xl mr-3">🤝</span>Manage Independently</h3>
+                    <p class="text-gray-700">Empowering community members to participate and take a leading role in identifying and solving their own health problems.</p>
+                </div>
+            </div>
+
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">The 4E Principle for Good Health</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-xl font-bold text-[#58508D] mb-2">1. Ether (Air) 🌬️</h4>
+                    <p class="text-gray-700">Prioritize clean air by ensuring proper airflow in homes and avoiding polluted or crowded public spaces.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-xl font-bold text-[#BC5090] mb-2">2. Eating 🥗</h4>
+                    <p class="text-gray-700">Eat beneficial foods from all 5 groups suitable for your body's needs, drink fresh water, and avoid overeating.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-xl font-bold text-[#FF6361] mb-2">3. Exercise 🏃‍♀️</h4>
+                    <p class="text-gray-700">Move daily. Regular exercise freshens the body, clears the mind, and is a powerful tool for preventing illness.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-xl font-bold text-[#FFA600] mb-2">4. Emotion ❤️</h4>
+                    <p class="text-gray-700">The most important factor. Emotions directly impact all body systems, from cardiovascular health to digestion.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-[#003F5C] mb-6 text-center">2. The Interconnected Problem Cycle</h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-4xl mx-auto text-center">Health problems do not exist in a vacuum. They are deeply interlinked with economic and educational issues, creating a cycle that can trap communities in poverty and poor health. Breaking this cycle requires addressing all three aspects.</p>
+            <div class="bg-white p-8 rounded-lg shadow-xl">
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8">
+                    <div class="p-6 bg-gray-50 rounded-lg shadow text-center w-full md:w-1/3">
+                        <h3 class="text-xl font-bold text-[#FF6361] mb-2">Economic Problems</h3>
+                        <p class="text-gray-700">High cost of living and low earnings lead to poverty.</p>
+                    </div>
+                    <div class="text-4xl font-bold text-[#58508D] transform rotate-90 md:rotate-0">→</div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow text-center w-full md:w-1/3">
+                        <h3 class="text-xl font-bold text-[#BC5090] mb-2">Educational Problems</h3>
+                        <p class="text-gray-700">Poverty limits access to education, leading to low literacy.</p>
+                    </div>
+                    <div class="text-4xl font-bold text-[#58508D] transform rotate-90 md:rotate-0">→</div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow text-center w-full md:w-1/3">
+                        <h3 class="text-xl font-bold text-[#FFA600] mb-2">Health Problems</h3>
+                        <p class="text-gray-700">Lack of resources and knowledge leads to disease.</p>
+                    </div>
+                </div>
+                <p class="text-center text-xl text-[#003F5C] font-semibold mt-6">(This cycle reinforces itself, making intervention in all areas necessary)</p>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-[#003F5C] mb-6 text-center">3. Identifying & Prioritizing the Issues</h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-4xl mx-auto text-center">To effectively solve problems, we must first collect accurate data through methods like observation, interviews, and questionnaires. Once data is gathered, a prioritization process is crucial. This is often done by scoring problems based on key elements.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Case Study: "Almost Happy" Community</h3>
+                    <p class="text-gray-700 mb-6">In this community, three major problems were identified. They were scored by members based on their size, severity, difficulty to solve, and community interest. The results clearly identified the most urgent priority.</p>
+                    <div class="w-full max-w-xl mx-auto h-80 md:h-96 relative">
+                        <canvas id="priorityChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Key Scoring Elements</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-2xl text-[#58508D] font-bold mr-4">1.</span>
+                            <div>
+                                <h4 class="text-lg font-semibold text-[#58508D]">Size</h4>
+                                <p class="text-gray-700">How many people are affected? What is the prevalence of the disease?</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-2xl text-[#BC5090] font-bold mr-4">2.</span>
+                            <div>
+                                <h4 class="text-lg font-semibold text-[#BC5090]">Severity</h4>
+                                <p class="text-gray-700">What are the rates of death or disability? What is the economic impact?</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-2xl text-[#FF6361] font-bold mr-4">3.</span>
+                            <div>
+                                <h4 class="text-lg font-semibold text-[#FF6361]">Difficulty</h4>
+                                <p class="text-gray-700">Do we have the resources, budget, knowledge, and time to solve it?</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-2xl text-[#FFA600] font-bold mr-4">4.</span>
+                            <div>
+                                <h4 class="text-lg font-semibold text-[#FFA600]">Awareness</h4>
+                                <p class="text-gray-700">Is the community worried? Are people eager to participate in finding a solution?</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-[#003F5C] mb-6 text-center">4. A Tale of Three Communities</h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-4xl mx-auto text-center">Health challenges are not one-size-fits-all. The problems in dense urban centers are vastly different from those in agricultural rural areas, requiring tailored solutions.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Urban Problem Composition</h3>
+                    <p class="text-gray-700 mb-6">Urban issues are often driven by density and inequality, leading to pollution, social friction, and stress-related or infectious diseases.</p>
+                    <div class="w-full max-w-md mx-auto h-80 md:h-96 relative">
+                        <canvas id="urbanChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 text-center">Rural Problem Composition</h3>
+                    <p class="text-gray-700 mb-6">Rural issues are frequently tied to the economy, environment, and access to care, resulting in poverty, lifestyle diseases, and service gaps.</p>
+                    <div class="w-full max-w-md mx-auto h-80 md:h-96 relative">
+                        <canvas id="ruralChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-3xl font-bold text-[#003F5C] mb-6 text-center">5. Charting a Path Forward: 7 Guidelines</h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-4xl mx-auto text-center">Solving deep-rooted health problems requires a comprehensive strategy that goes beyond public health services alone. It demands community participation, resource management, and a focus on education and prevention.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start">
+                    <span class="text-3xl font-bold text-[#58508D] mr-4">1.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#58508D] mb-1">Control Birth Rate</h4>
+                        <p class="text-gray-700">Manage population growth so services can adequately meet the community's needs.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start">
+                    <span class="text-3xl font-bold text-[#BC5090] mr-4">2.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#BC5090] mb-1">Improve Environment</h4>
+                        <p class="text-gray-700">Focus on sanitation, pollution reduction (air, water, noise), and waste management.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start">
+                    <span class="text-3xl font-bold text-[#FF6361] mr-4">3.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#FF6361] mb-1">Promote Physical Activity</h4>
+                        <p class="text-gray-700">Encourage regular exercise and nutritious food, based on "Prevention is better than a cure."</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start">
+                    <span class="text-3xl font-bold text-[#FFA600] mr-4">4.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#FFA600] mb-1">Provide Welfare Services</h4>
+                        <p class="text-gray-700">Ensure a safety net for the poor and disadvantaged via insurance and social security.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start">
+                    <span class="text-3xl font-bold text-[#003F5C] mr-4">5.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#003F5C] mb-1">Distribute Resources</h4>
+                        <p class="text-gray-700">Improve and develop local community health centers into Health Promoting Hospitals.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start">
+                    <span class="text-3xl font-bold text-[#58508D] mr-4">6.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#58508D] mb-1">Invest in Health Promotion</h4>
+                        <p class="text-gray-700">Train Village Health Care Volunteers to assist in primary health care processes.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md flex items-start col-span-1 md:col-span-2 md:w-1/2 md:mx-auto">
+                    <span class="text-3xl font-bold text-[#BC5090] mr-4">7.</span>
+                    <div>
+                        <h4 class="text-xl font-bold text-[#BC5090] mb-1">Modify Health Behaviors</h4>
+                        <p class="text-gray-700">Provide education to reduce risky behaviors and promote healthy habits for the long term.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-8 bg-gray-200 mt-12">
+        <p class="text-gray-600">This infographic provides a summary based on the "Unit 7: Health Care in the Community" analysis.</p>
+    </footer>
+
+    <script>
+        // Set default font family for all charts to match the document
+        Chart.defaults.font.family = "'Crimson Text', 'Times New Roman', serif";
+        Chart.defaults.font.size = 14;
+
+        function wrapLabel(label) {
+            if (label.length <= 16) {
+                return label;
+            }
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > 16 && currentLine.length > 0) {
+                    lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            }
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        const commonTooltipCallback = {
+            title: function(tooltipItems) {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            }
+        };
+
+        const chartColors = ['#58508D', '#BC5090', '#FF6361', '#FFA600', '#003F5C'];
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const priorityCtx = document.getElementById('priorityChart').getContext('2d');
+            new Chart(priorityCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Accidents', 'Diabetes', 'Water Pollution and Contamination'].map(wrapLabel),
+                    datasets: [{
+                        label: 'Total Priority Score',
+                        data: [15, 11, 9],
+                        backgroundColor: ['#FF6361', '#FFA600', '#58508D'],
+                        borderColor: ['#FF6361', '#FFA600', '#58508D'],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            callbacks: commonTooltipCallback
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: 'Priority Score'
+                            }
+                        }
+                    }
+                }
+            });
+
+            const urbanCtx = document.getElementById('urbanChart').getContext('2d');
+            new Chart(urbanCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Environmental', 'Residential', 'Crime', 'Health', 'Social'],
+                    datasets: [{
+                        label: 'Urban Problem Categories',
+                        data: [1, 1, 1, 1, 1],
+                        backgroundColor: chartColors,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                        },
+                        tooltip: {
+                            callbacks: commonTooltipCallback
+                        }
+                    }
+                }
+            });
+
+            const ruralCtx = document.getElementById('ruralChart').getContext('2d');
+            new Chart(ruralCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Economic', 'Social', 'Health', 'Health Services'],
+                    datasets: [{
+                        label: 'Rural Problem Categories',
+                        data: [1, 1, 1, 1],
+                        backgroundColor: ['#58508D', '#BC5090', '#FF6361', '#FFA600'],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                        },
+                        tooltip: {
+                            callbacks: commonTooltipCallback
+                        }
+                    }
+                }
+            });
+
+        });
+    </script>
+</body>
+</html>
